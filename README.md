@@ -1,4 +1,4 @@
-# TXXX Downloader (Browser Extension)
+# TXXX Video Downloader (Browser Extension)
 
 > Download TXXX videos as MP4 files directly from supported watch pages.
 
@@ -12,7 +12,7 @@ TXXX Downloader is a browser extension built for users who want a straightforwar
 
 ## Links
 
-- :rocket: Get it here: [TXXX Downloader](https://serp.ly/txxx-downloader)
+- :rocket: Get it here: [TXXX Downloader](https://serp.ly/txxx-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/txxx-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/txxx-downloader/issues)
@@ -128,7 +128,7 @@ The extension only works on media you can already open and play in your active b
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/txxx-downloader](https://serp.ly/txxx-downloader)
+Start here: [https://serp.ly/txxx-downloader?via=github](https://serp.ly/txxx-downloader?via=github)
 
 ## Installation Instructions
 
